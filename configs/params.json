@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "date_range": {
+    "start": "2025-10-01",
+    "end": "2026-02-05"
+  },
+  "counts": {
+    "agents": 12,
+    "merchants": 220,
+    "stores_per_merchant": [1, 4],
+    "devices_per_store": [1, 3],
+    "payments": 9000
+  },
+  "rates": {
+    "success": 0.92,
+    "refund": 0.05,
+    "chargeback": 0.003
+  },
+  "amount_range": [5, 5000],
+  "merchant_fee_rate_range": [0.003, 0.012],
+  "channel_cost_rate_range": [0.001, 0.006],
+  "agent_commission_rate_range": [0.05, 0.15],
+  "categories": ["餐饮", "零售", "出行", "服务", "教育", "医疗", "电商"],
+  "channels": ["通道A", "通道B", "通道C"],
+  "methods": ["微信", "支付宝", "银行卡", "云闪付"],
+  "cities": ["北京", "上海", "广州", "深圳", "杭州", "成都", "武汉", "南京", "西安", "长沙"],
+  "banks": ["工行", "建行", "中行", "农行", "招行", "平安", "民生", "光大"],
+  "device_types": ["POS", "扫码盒", "聚合码牌"]
+}

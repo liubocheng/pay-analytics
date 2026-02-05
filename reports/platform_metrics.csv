@@ -1,0 +1,2 @@
+scope,total_orders,success_orders,success_rate,gmv_gross,gmv_net,aov,refund_rate,refund_amount,chargeback_rate,chargeback_amount,platform_revenue,channel_cost,agent_commission,merchant_net,device_active_rate,device_output,risk_event_rate
+platform,9000,8284,0.9204,20734160.87,19935731.94,2406.53,0.05,643311.82,0.0029,44759.99,81182.47,73994.51,15491.74,19935731.94,1.0,19298.87,0.0198

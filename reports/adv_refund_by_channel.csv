@@ -1,0 +1,4 @@
+channel,refund_orders,refund_amount,avg_refund_delay_days
+通道A,125,185855.11000000002,5.112
+通道B,129,206776.19,4.906976744186046
+通道C,160,250680.52,4.9625
